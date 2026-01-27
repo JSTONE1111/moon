@@ -26,7 +26,7 @@ tracing = { workspace = true }
 
 # For extism/wastime (keep in sync with proto)
 extism = { workspace = true }
-wasmtime = "~30.0.2"
+wasmtime = "~36.0.5"
 wasi-common = "~30.0.2"
 wiggle = "~30.0.2"
 
