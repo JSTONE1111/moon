@@ -26,7 +26,7 @@
     "cytoscape-dagre": "^2.5.0",
     "docusaurus-plugin-llms": "^0.1.4",
     "docusaurus-plugin-typedoc-api": "^4.4.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
